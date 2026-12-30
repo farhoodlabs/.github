@@ -8,6 +8,8 @@
 
 Personal projects: Kubernetes tools, AI integrations and 3D printers.
 
+[Sponsorship and ways to help](https://github.com/farhoodlabs/.github/blob/main/SPONSORSHIP.md)
+
 ## Headlamp plugins
 
 Plugins for [Headlamp](https://headlamp.dev/), the Kubernetes UI. All five are Apache-2.0.
