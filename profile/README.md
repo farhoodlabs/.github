@@ -45,6 +45,7 @@ Each plugin's README lists its requirements and the permissions it needs.
 ## 3D printing
 
 - [**Bob**](https://github.com/farhoodlabs/printer-bob) is a Voron V0 being rebuilt as a Pandora’s Box with three Galileo 2 Z drives. The repository has build notes, printable parts and a [SolidCraft rendering](https://github.com/farhoodlabs/printer-bob/blob/main/cad/assembly.png) of the planned build.
+- [**Dr. Nefario**](https://github.com/farhoodlabs/printer-drnefario) is a ZeroG Mercury One.1 rebuild with four CoreXY motors and a three-point Hydra bed. See the [SolidCraft rendering](https://github.com/farhoodlabs/printer-drnefario/blob/main/cad/assembly.png), [build log](https://github.com/farhoodlabs/printer-drnefario/blob/main/docs/print-build.md) and [printable parts](https://github.com/farhoodlabs/printer-drnefario/tree/main/parts).
 - [**Kevin**](https://github.com/farhoodlabs/printer-kevin): a RatRig V-Minion 3D printer. The repository has build notes, frame measurements and designs for its own parts, which are still being tested.
 
 ## Intervals.icu for Claude
