@@ -6,9 +6,11 @@
 </picture>
 </p>
 
-Plugins for [Headlamp](https://headlamp.dev/), the Kubernetes UI. All are open source under Apache-2.0.
+Personal projects: Kubernetes tools, AI integrations and 3D printers.
 
 ## Headlamp plugins
+
+Plugins for [Headlamp](https://headlamp.dev/), the Kubernetes UI. All five are Apache-2.0.
 
 | Plugin | What it does | Install |
 | :--- | :--- | :--- |
@@ -18,7 +20,8 @@ Plugins for [Headlamp](https://headlamp.dev/), the Kubernetes UI. All are open s
 | [**Rook**](https://github.com/farhoodlabs/headlamp-rook-plugin) | Shows the health, capacity, storage resources and CSI drivers of a Rook-Ceph deployment. Read-only. | [Artifact&nbsp;Hub](https://artifacthub.io/packages/headlamp/headlamp-rook/headlamp-rook-plugin) |
 | [**Sealed Secrets**](https://github.com/farhoodlabs/headlamp-sealed-secrets-plugin) | Creates and manages Bitnami Sealed Secrets. Values are encrypted in your browser. | [Artifact&nbsp;Hub](https://artifacthub.io/packages/headlamp/headlamp-sealed-secrets/headlamp-sealed-secrets) |
 
-## Installing
+<details>
+<summary>How to install them</summary>
 
 **Desktop app:** open the Plugin Catalog, turn off "Only official plugins" in its settings, then search for the plugin and install it.
 
@@ -34,3 +37,22 @@ pluginsManager:
 ```
 
 Each plugin's README lists its requirements and the permissions it needs.
+
+</details>
+
+## 3D printing
+
+- [**Kevin**](https://github.com/farhoodlabs/printer-kevin): a RatRig V-Minion 3D printer. The repository has build notes, frame measurements and designs for its own parts, which are still being tested.
+
+## Intervals.icu for Claude
+
+A self-hosted MCP server that lets Claude read and update training data in [Intervals.icu](https://intervals.icu/). It runs as three services:
+
+- [**intervalsicu-mcp**](https://github.com/farhoodlabs/intervalsicu-mcp): the MCP server, covering activities, events, wellness, power curves and gear. A fork of [mvilanova/intervals-mcp-server](https://github.com/mvilanova/intervals-mcp-server), reworked for multiple users.
+- [**intervalsicu-mcp-ui**](https://github.com/farhoodlabs/intervalsicu-mcp-ui): the portal where users sign in and connect their Intervals.icu account, and admins approve them.
+- [**intervalsicu-mcp-auth**](https://github.com/farhoodlabs/intervalsicu-mcp-auth): the OAuth 2.1 server the other two rely on.
+
+## Other plugins
+
+- [**paperclip-plugin-k8s**](https://github.com/farhoodlabs/paperclip-plugin-k8s): runs [Paperclip](https://github.com/paperclipai/paperclip) agent environments in Kubernetes pods.
+- [**dify-plugin-minimax-kit**](https://github.com/farhoodlabs/dify-plugin-minimax-kit): MiniMax image, music, voice and video generation for [Dify](https://github.com/langgenius/dify). A fork of [quicksandznzn/dify-plugin-minimax-kit](https://github.com/quicksandznzn/dify-plugin-minimax-kit) that uses the `minimax.io` API.
