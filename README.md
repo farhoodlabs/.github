@@ -6,10 +6,14 @@
 
 ## Sponsorship
 
-The organization profile and the default **Sponsor** button link to
-[SPONSORSHIP.md](SPONSORSHIP.md). Repositories inherit
-[`.github/FUNDING.yml`](.github/FUNDING.yml) unless they have their own funding file.
+The organization profile links to [SPONSORSHIP.md](SPONSORSHIP.md).
+[`.github/FUNDING.yml`](.github/FUNDING.yml) sets the same destination for the
+**Sponsor** button. A repository’s own funding file overrides this default.
+
+GitHub controls button visibility separately for each repository. Before enabling
+**Settings → General → Features → Sponsorships**, check that the repository uses
+the shared link. Then open the **Sponsor** button and verify the destination.
 
 Once the Farhood Labs GitHub Sponsors profile is public, replace the `custom` entry
-in the shared file with `github: [farhoodlabs]` and add the verified profile link
-to [SPONSORSHIP.md](SPONSORSHIP.md).
+in the shared file with `github: [farhoodlabs]` and update the status and link
+in [SPONSORSHIP.md](SPONSORSHIP.md).
