@@ -8,7 +8,7 @@
 
 Personal projects: Kubernetes tools, AI integrations and 3D printers.
 
-[Sponsorship and ways to help](https://github.com/farhoodlabs/.github/blob/main/SPONSORSHIP.md)
+[Sponsor Farhood Labs](https://github.com/sponsors/farhoodlabs) · [Other ways to help](https://github.com/farhoodlabs/.github/blob/main/SPONSORSHIP.md#other-ways-to-help)
 
 ## Headlamp plugins
 
