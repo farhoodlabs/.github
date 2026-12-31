@@ -5,14 +5,13 @@
 Farhood Labs builds open source tools for people who run Kubernetes clusters, connect
 AI assistants to their own services, and build 3D printers.
 
-**Farhood Labs isn’t accepting payments through GitHub Sponsors yet.** When
-sponsorships open, you’ll find the official link here.
+**[Sponsor Farhood Labs on GitHub](https://github.com/sponsors/farhoodlabs)**
 
-Interested in sponsoring a project? [Open a public issue](https://github.com/farhoodlabs/.github/issues/new?title=Sponsorship%20question)
+Have a question about sponsorship? [Open a public issue](https://github.com/farhoodlabs/.github/issues/new?title=Sponsorship%20question)
 and mention the project and the work you’d like to support. Please leave out
 personal and payment information.
 
-## What sponsorship would support
+## What sponsorship supports
 
 - **More hardware testing.** The [Intel GPU plugin](https://github.com/farhoodlabs/headlamp-intel-gpu-plugin)
   shows which pods use a GPU and how many slots are free. Testing on more devices
@@ -23,7 +22,7 @@ personal and payment information.
 - **Reproducible examples.** Clear installation notes, translations and examples
   with synthetic data make it easier to try the tools without exposing a real cluster.
 
-## How to help today
+## Other ways to help
 
 Pick a [Farhood Labs project](https://github.com/farhoodlabs) and share feedback in
 its repository.
