@@ -1,12 +1,16 @@
 <img src="profile/assets/farhood-labs-f-mark.svg" alt="" width="64">
 
-# Sponsor Farhood Labs
+# Support Farhood Labs
 
 Farhood Labs builds open source tools for people who run Kubernetes clusters, connect
 AI assistants to their own services, and build 3D printers.
 
-**GitHub Sponsors is not open for Farhood Labs yet.** When sponsorships are available,
-this page will link to the official Farhood Labs profile.
+**Farhood Labs isn’t accepting payments through GitHub Sponsors yet.** When
+sponsorships open, you’ll find the official link here.
+
+Interested in sponsoring a project? [Open a public issue](https://github.com/farhoodlabs/.github/issues/new?title=Sponsorship%20question)
+and mention the project and the work you’d like to support. Please leave out
+personal and payment information.
 
 ## What sponsorship would support
 
@@ -21,10 +25,10 @@ this page will link to the official Farhood Labs profile.
 
 ## How to help today
 
-Try a [Farhood Labs project](https://github.com/farhoodlabs), report a bug with a
-small example, or suggest a documentation fix in its repository. For a compatibility
-report, include the versions you tested and what you expected to happen. Please
-remove private names, addresses, credentials and other identifying details.
+Pick a [Farhood Labs project](https://github.com/farhoodlabs) and share feedback in
+its repository.
 
-For [general sponsorship questions](https://github.com/farhoodlabs/.github/issues/new?title=Sponsorship%20question),
-open a public issue without personal or payment information.
+- **Test a release.** Include the versions you tried, what you expected and what happened.
+- **Report a bug.** Share the smallest example that reproduces it. Remove credentials,
+  private names, addresses and other identifying details.
+- **Improve the docs.** Point out a step that was hard to follow or suggest a correction.
